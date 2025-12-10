@@ -1,0 +1,101 @@
+/* css/dark-mode.css
+   Estilos básicos para modo oscuro. Se aplican cuando el elemento raíz tiene la clase .dark-theme
+*/
+.dark-theme {
+  background-color: #0f1113;
+  color: #e6eef3;
+}
+
+/* Navbar */
+.dark-theme .navbar,
+.dark-theme .navbar-menu,
+.dark-theme .navbar-item,
+.dark-theme .navbar-link {
+  background-color: #0b0c0d;
+  color: #e6eef3;
+}
+
+/* Content blocks */
+.dark-theme .box,
+.dark-theme .card,
+.dark-theme .panel,
+.dark-theme .modal-card,
+.dark-theme .dropdown-content,
+.dark-theme .table {
+  background-color: #121416;
+  color: #dfeef6;
+  border-color: #222527;
+}
+
+/* Notifications */
+.dark-theme .notification {
+  background-color: #141619;
+  color: #e6eef3;
+  border-color: #262728;
+}
+
+/* Buttons */
+.dark-theme .button,
+.dark-theme .buttons .button {
+  color: #e6eef3;
+  background-color: #1b1d20;
+  border-color: #2a2c30;
+}
+.dark-theme .button.is-primary {
+  background-color: #2b6fd6;
+  border-color: #2256b0;
+  color: #fff;
+}
+
+/* Inputs / selects / textareas */
+.dark-theme input,
+.dark-theme textarea,
+.dark-theme select,
+.dark-theme .input,
+.dark-theme .select select,
+.dark-theme .textarea {
+  background-color: #0f1113;
+  color: #e6eef3;
+  border: 1px solid #232526;
+}
+
+/* Links */
+.dark-theme a,
+.dark-theme .navbar a,
+.dark-theme .navbar-item {
+  color: #cfe7ff;
+}
+
+/* File name text in file input */
+.dark-theme .file-name {
+  color: #cbdfe9;
+}
+
+/* Small tweaks for lists and labels */
+.dark-theme label,
+.dark-theme .label,
+.dark-theme .help {
+  color: #cfe7ff;
+}
+
+/* Table rows */
+.dark-theme table thead th {
+  background-color: #0f1113;
+  color: #dfeef6;
+}
+.dark-theme table tbody tr td {
+  border-color: #1f2224;
+  color: #dfeef6;
+}
+
+/* Ensure notifications with semantic classes still read well */
+.dark-theme .notification.is-success { background-color:#133616; color:#cfe8d0; }
+.dark-theme .notification.is-danger  { background-color:#3b1414; color:#f7c7c7; }
+.dark-theme .notification.is-info    { background-color:#0f2b3f; color:#cfe9ff; }
+
+/* Optional: smooth transition */
+.dark-theme *,
+.dark-theme *::before,
+.dark-theme *::after {
+  transition: background-color .15s linear, color .15s linear, border-color .15s linear;
+}
